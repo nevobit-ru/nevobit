@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nevobit — Разработка сайтов на 1С-Битрикс, WordPress, Vue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="nevobit.css">
+</head>
+<body>
+
+  <!-- Light beams -->
+  <div class="beams" aria-hidden="true">
+    <div class="beam-1"></div>
+    <div class="beam-2"></div>
+    <div class="beam-fade-l"></div>
+    <div class="beam-fade-r"></div>
+  </div>
+
+  <div class="page">
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <div class="logo-wrap">
+        <a href="#" class="logo">
+          <button class="logo-bars-btn" onclick="toggleLogoMenu(event)" aria-label="Открыть меню" aria-expanded="false">
+            <span class="logo-bars">
+              <span class="logo-bar"></span>
+              <span class="logo-bar"></span>
+            </span>
+          </button>
+          nevobit
+        </a>
+        <div class="logo-menu" id="logoMenu">
+          <a href="#uslugi" class="logo-menu-item" onclick="closeLogoMenu(); scrollTo('uslugi', event)">Услуги</a>
+          <a href="#" class="logo-menu-item">О нас</a>
+          <a href="#keysy" class="logo-menu-item" onclick="closeLogoMenu(); scrollTo('keysy', event)">Кейсы</a>
+          <a href="#zayavka" class="logo-menu-item" onclick="closeLogoMenu(); scrollTo('zayavka', event)">Контакты</a>
+          <a href="#" class="logo-menu-item logo-menu-item--accent">Магазин</a>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#uslugi" class="nav-link" onclick="scrollTo('uslugi',event)">Услуги</a>
+        <a href="#keysy" class="nav-link" onclick="scrollTo('keysy',event)">Кейсы</a>
+        <a href="tel:89140073313" class="nav-phone">8 914 007 3313</a>
+        <button class="btn btn-filled btn-sm" onclick="scrollTo('zayavka')">Обсудить проект</button>
+      </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="label" style="margin-bottom:30px">
+          <span class="label-line"></span>
+          <span class="label-text">Web-студия полного цикла</span>
+        </div>
+        <h1>Сайты, которые<br>приносят клиентов</h1>
+        <p class="hero-lead">nevobit — команда разработки на 1С-Битрикс, WordPress и Vue. Глубоко погружаемся в задачу, собираем нужные модули, компоненты и ботов — и сдаём проект в срок по адекватной цене.</p>
+        <div class="hero-actions">
+          <button class="btn btn-filled btn-lg" onclick="scrollTo('zayavka')">Оставить заявку</button>
+          <button class="btn btn-outline btn-lg" onclick="scrollTo('keysy')">Смотреть кейсы</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">9+</span>
+            <span class="stat-label">лет в разработке</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">120+</span>
+            <span class="stat-label">проектов сдано</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3</span>
+            <span class="stat-label">стека: Битрикс · WP · Vue</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== УСЛУГИ ===== -->
+    <section id="uslugi" class="section">
+      <div class="wrap">
+        <div class="label">
+          <span class="label-line"></span>
+          <span class="label-text">Услуги</span>
+        </div>
+        <h2>Разработка под ключ на проверенных технологиях</h2>
+        <div class="services-grid">
+
+          <div class="service-card">
+            <span class="service-tag">CMS</span>
+            <h3>Сайты на 1С-Битрикс</h3>
+            <p>Корпоративные сайты и порталы, каталоги, интеграции с 1С и CRM. Гибкие компоненты и удобная админка.</p>
+            <span class="service-price">От 90 000 ₽</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-tag">CMS</span>
+            <h3>Сайты на WordPress</h3>
+            <p>Лендинги, блоги и корпоративные сайты с удобной админкой. Быстрый запуск, лёгкое наполнение контентом.</p>
+            <span class="service-price">От 45 000 ₽</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-tag">Frontend</span>
+            <h3>Веб-приложения на Vue</h3>
+            <p>SPA, личные кабинеты и интерактивные интерфейсы. Быстрые, отзывчивые, с продуманной архитектурой.</p>
+            <span class="service-price">От 150 000 ₽</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-tag">E-Commerce</span>
+            <h3>Интернет-магазины</h3>
+            <p>Каталог, корзина, онлайн-оплата и доставка. Интеграция с 1С, складом и системами аналитики.</p>
+            <span class="service-price">От 120 000 ₽</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-tag">Automation</span>
+            <h3>Модули, компоненты, боты</h3>
+            <p>Кастомные модули, Telegram-боты и автоматизация процессов. Готовая база решений ускоряет работу.</p>
+            <span class="service-price">От 30 000 ₽</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-tag">Support</span>
+            <h3>Поддержка и доработка</h3>
+            <p>Развитие, ускорение и сопровождение существующих сайтов. Берём чужой код и доводим до результата.</p>
+            <span class="service-price">От 15 000 ₽/мес</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПРЕИМУЩЕСТВА ===== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="label">
+          <span class="label-line"></span>
+          <span class="label-text">Почему мы</span>
+        </div>
+        <h2>Не просто верстаем — решаем задачи бизнеса</h2>
+        <div class="advantages-grid">
+
+          <div class="adv-card">
+            <span class="adv-num">01</span>
+            <div class="adv-body">
+              <h3>Глубокое понимание задач</h3>
+              <p>Разбираемся в вашем бизнесе и предлагаем решения, а не просто рисуем по ТЗ. Сайт работает на цель.</p>
+            </div>
+          </div>
+
+          <div class="adv-card">
+            <span class="adv-num">02</span>
+            <div class="adv-body">
+              <h3>Командная разработка</h3>
+              <p>Дизайн, бэкенд и фронтенд идут параллельно. Проект движется быстрее, а качество не страдает.</p>
+            </div>
+          </div>
+
+          <div class="adv-card">
+            <span class="adv-num">03</span>
+            <div class="adv-body">
+              <h3>Готовые модули и компоненты</h3>
+              <p>Своя база проверенных решений и ботов ускоряет разработку и заметно снижает стоимость проекта.</p>
+            </div>
+          </div>
+
+          <div class="adv-card">
+            <span class="adv-num">04</span>
+            <div class="adv-body">
+              <h3>Адекватные цены и сроки</h3>
+              <p>Фиксируем смету и дедлайн в договоре. Без скрытых доплат и сдвигов сроков — вы знаете, за что платите.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КЕЙСЫ ===== -->
+    <section id="keysy" class="section">
+      <div class="wrap">
+        <div class="label">
+          <span class="label-line"></span>
+          <span class="label-text">Кейсы</span>
+        </div>
+        <h2>Наши работы</h2>
+        <div class="portfolio-list">
+
+          <div class="portfolio-item">
+            <div class="portfolio-thumb" role="img" aria-label="Rockwool — Скандик"
+              style="background-image: linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.18)), url('project/assets/portfolio-rockwool.png');">
+            </div>
+            <div class="portfolio-info">
+              <h3>Rockwool — Скандик</h3>
+              <p>Лендинг для линейки теплоизоляции: калькулятор, заявка в один клик, рост конверсии на 34%.</p>
+            </div>
+          </div>
+
+          <div class="portfolio-item">
+            <div class="portfolio-thumb" role="img" aria-label="Магазин стройматериалов"
+              style="background: linear-gradient(135deg, #1a1424, #0d0d0d);">
+              <div class="portfolio-thumb-inner">
+                <span style="font-size:64px;font-weight:800;color:rgba(163,104,215,0.35);letter-spacing:-0.03em;">1С</span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3>Магазин стройматериалов</h3>
+              <p>Каталог на 4000+ позиций на 1С-Битрикс: корзина, онлайн-оплата, двусторонняя интеграция с 1С.</p>
+            </div>
+          </div>
+
+          <div class="portfolio-item">
+            <div class="portfolio-thumb" role="img" aria-label="Личный кабинет сервиса"
+              style="background: linear-gradient(135deg, #161616, #0a0a0a);">
+              <div class="portfolio-thumb-inner">
+                <span style="font-size:56px;font-weight:800;color:rgba(193,121,255,0.3);letter-spacing:-0.03em;">Vue</span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3>Личный кабинет сервиса</h3>
+              <p>SPA-кабинет на Vue с дашбордом, биллингом и Telegram-ботом для уведомлений. Запуск за 6 недель.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЭТАПЫ ===== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="label">
+          <span class="label-line"></span>
+          <span class="label-text">Процесс</span>
+        </div>
+        <h2>Как идёт работа</h2>
+        <div class="process-grid">
+
+          <div class="process-step">
+            <span class="process-num">01</span>
+            <h3>Бриф и обсуждение</h3>
+            <p>Изучаем задачу, цели и конкурентов. Предлагаем решение и оценку.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-num">02</span>
+            <h3>Смета и договор</h3>
+            <p>Фиксируем объём, стоимость и сроки. Прозрачные этапы оплаты.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-num">03</span>
+            <h3>Дизайн</h3>
+            <p>Прототип и макеты. Согласуем до строчки кода — без переделок потом.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-num">04</span>
+            <h3>Разработка</h3>
+            <p>Верстка, бэкенд, интеграции. Показываем прогресс на тестовом сервере.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-num">05</span>
+            <h3>Запуск и поддержка</h3>
+            <p>Переносим на боевой сервер, обучаем и сопровождаем после релиза.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЗАЯВКА ===== -->
+    <section id="zayavka" class="form-section">
+      <div class="wrap">
+        <div class="form-box">
+
+          <div class="form-info">
+            <div class="label">
+              <span class="label-line"></span>
+              <span class="label-text">Заявка</span>
+            </div>
+            <h2>Обсудим ваш проект</h2>
+            <p>Оставьте контакты — свяжемся в течение часа, зададим пару вопросов и подготовим оценку. Это бесплатно и ни к чему не обязывает.</p>
+            <a href="tel:89140073313" class="form-tel">8 914 007 3313</a>
+          </div>
+
+          <div>
+            <div class="form-fields" id="formFields">
+              <div class="input-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <input id="inputName" type="text" class="field" placeholder="Ваше имя" autocomplete="name">
+              </div>
+              <div class="input-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <input id="inputPhone" type="tel" class="field" placeholder="Телефон" autocomplete="tel">
+              </div>
+              <button class="btn btn-filled btn-lg form-btn" onclick="submitForm()">Отправить заявку</button>
+              <p class="form-privacy">Нажимая на кнопку, вы соглашаетесь с условиями Политики конфиденциальности.</p>
+            </div>
+
+            <div class="form-success" id="formSuccess">
+              <div class="success-title">Заявка отправлена ✓</div>
+              <div class="success-body" id="successBody">Спасибо! Свяжемся с вами в течение часа.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-inner">
+          <a href="#" class="footer-logo">
+            <span class="footer-bars" aria-hidden="true">
+              <span class="footer-bar"></span>
+              <span class="footer-bar"></span>
+            </span>
+            nevobit
+          </a>
+          <span class="footer-copy">© 2026 nevobit · Разработка сайтов на Битрикс, WordPress и Vue</span>
+          <a href="tel:89140073313" class="footer-phone">8 914 007 3313</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+  <script src="nevobit.js"></script>
+</body>
+</html>

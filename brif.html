@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бриф на разработку сайта — nevobit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="brif.css">
+</head>
+<body>
+
+  <div class="beams" aria-hidden="true">
+    <div class="beam-1"></div>
+    <div class="beam-2"></div>
+    <div class="beam-fade-l"></div>
+    <div class="beam-fade-r"></div>
+  </div>
+
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo-wrap">
+        <a href="nevobit.html" class="logo">
+          <button class="logo-bars-btn" onclick="toggleLogoMenu(event)" aria-label="Открыть меню" aria-expanded="false">
+            <span class="logo-bars">
+              <span class="logo-bar"></span>
+              <span class="logo-bar"></span>
+            </span>
+          </button>
+          nevobit
+        </a>
+        <div class="logo-menu" id="logoMenu">
+          <a href="nevobit.html#uslugi" class="logo-menu-item">Услуги</a>
+          <a href="nevobit.html" class="logo-menu-item">О нас</a>
+          <a href="nevobit.html#keysy" class="logo-menu-item">Кейсы</a>
+          <a href="nevobit.html#zayavka" class="logo-menu-item">Контакты</a>
+          <a href="#" class="logo-menu-item logo-menu-item--accent">Магазин</a>
+        </div>
+      </div>
+      <div class="nav">
+        <span class="brif-header-tag">Бриф / Brief</span>
+        <a href="tel:89140073313" class="nav-phone">8 914 007 3313</a>
+      </div>
+    </header>
+
+    <!-- LAYOUT -->
+    <div class="brif-layout">
+
+      <!-- Progress rail -->
+      <aside class="brif-rail">
+        <p class="brif-rail-title">Прогресс</p>
+        <nav class="brif-rail-nav">
+          <span class="brif-rail-line"></span>
+          <button class="brif-step-btn is-active" onclick="scrollToStep('step1')"><span class="brif-step-num">01</span><span class="brif-step-label">Тип сайта</span></button>
+          <button class="brif-step-btn" onclick="scrollToStep('step2')"><span class="brif-step-num">02</span><span class="brif-step-label">О компании</span></button>
+          <button class="brif-step-btn" onclick="scrollToStep('step3')"><span class="brif-step-num">03</span><span class="brif-step-label">Структура</span></button>
+          <button class="brif-step-btn" onclick="scrollToStep('step4')"><span class="brif-step-num">04</span><span class="brif-step-label">Функционал</span></button>
+          <button class="brif-step-btn" onclick="scrollToStep('step5')"><span class="brif-step-num">05</span><span class="brif-step-label">Дизайн</span></button>
+          <button class="brif-step-btn" onclick="scrollToStep('step6')"><span class="brif-step-num">06</span><span class="brif-step-label">Контент</span></button>
+          <button class="brif-step-btn" onclick="scrollToStep('step7')"><span class="brif-step-num">07</span><span class="brif-step-label">Контакты</span></button>
+        </nav>
+        <div class="brif-rail-hint">~10 минут на заполнение.<br>Поля можно пропускать — уточним на созвоне.</div>
+      </aside>
+
+      <!-- Main -->
+      <main class="brif-main">
+
+        <!-- Intro -->
+        <div class="brif-hero">
+          <span class="brif-eyebrow">Заполните бриф</span>
+          <h1>Бриф на разработку сайта</h1>
+          <p>Чем точнее вы опишете задачу, тем точнее будут сроки и стоимость — и тем быстрее ваш сайт начнёт приносить клиентов.</p>
+        </div>
+
+        <!-- Success (скрыто) -->
+        <div class="brif-success" id="brifSuccess">
+          <div class="brif-success-icon">✓</div>
+          <h2 class="brif-success-title">Бриф отправлен</h2>
+          <p class="brif-success-body">Спасибо, <span id="brifSuccessName"></span>! Изучим бриф и свяжемся в течение часа.</p>
+        </div>
+
+        <div id="brifForm">
+
+          <!-- 01 Тип сайта -->
+          <section class="brif-section" id="step1" data-step="1">
+            <div class="brif-section-head">
+              <span class="brif-section-num">01</span>
+              <h2 class="brif-section-title">Тип сайта</h2>
+            </div>
+            <p class="brif-section-desc">Что вам нужно? Выберите формат проекта.</p>
+            <div class="brif-grid">
+
+              <label class="brif-type-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <div class="brif-type-card">
+                  <span class="brif-type-tag">Лендинг</span>
+                  <span class="brif-type-title">Лендинг</span>
+                  <span class="brif-type-desc">Одностраничник с высокой конверсией. Идеально для продуктов, акций и услуг.</span>
+                </div>
+                <span class="sel-ring"></span>
+                <span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-type-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <div class="brif-type-card">
+                  <span class="brif-type-tag">CMS</span>
+                  <span class="brif-type-title">Корпоративный сайт</span>
+                  <span class="brif-type-desc">Многостраничник на WordPress или 1С-Битрикс. Блог, услуги, команда.</span>
+                </div>
+                <span class="sel-ring"></span>
+                <span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-type-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <div class="brif-type-card">
+                  <span class="brif-type-tag">E-Commerce</span>
+                  <span class="brif-type-title">Интернет-магазин</span>
+                  <span class="brif-type-desc">Каталог, корзина, онлайн-оплата и двусторонняя интеграция с 1С.</span>
+                </div>
+                <span class="sel-ring"></span>
+                <span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-type-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <div class="brif-type-card">
+                  <span class="brif-type-tag">Frontend</span>
+                  <span class="brif-type-title">Веб-приложение</span>
+                  <span class="brif-type-desc">SPA или личный кабинет на Vue. Быстро, интерактивно, с продуманной архитектурой.</span>
+                </div>
+                <span class="sel-ring"></span>
+                <span class="sel-check">✓</span>
+              </label>
+
+            </div>
+          </section>
+
+          <!-- 02 О компании -->
+          <section class="brif-section" id="step2" data-step="2">
+            <div class="brif-section-head">
+              <span class="brif-section-num">02</span>
+              <h2 class="brif-section-title">О компании и продукте</h2>
+            </div>
+            <p class="brif-section-desc">Расскажите, кто вы и что предлагаете.</p>
+            <div style="display:flex;flex-direction:column;gap:14px">
+              <div class="input-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <input type="text" class="field" placeholder="Название компании или проекта" autocomplete="organization">
+              </div>
+              <div class="input-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <input type="url" class="field" placeholder="Сайт или соцсети (если есть)">
+              </div>
+              <div class="brif-field-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <textarea rows="4" class="brif-textarea" placeholder="Чем вы занимаетесь? Опишите продукт или услугу"></textarea>
+              </div>
+              <div class="brif-field-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <textarea rows="3" class="brif-textarea" placeholder="Кто ваши клиенты / целевая аудитория?"></textarea>
+              </div>
+            </div>
+          </section>
+
+          <!-- 03 Структура -->
+          <section class="brif-section" id="step3" data-step="3">
+            <div class="brif-section-head">
+              <span class="brif-section-num">03</span>
+              <h2 class="brif-section-title">Структура сайта</h2>
+            </div>
+            <p class="brif-section-desc">Какие страницы и разделы нужны?</p>
+            <div class="brif-chips">
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Главная</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>О компании</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Услуги / Прайс</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Портфолио / Кейсы</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Блог</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Контакты</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Каталог</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Доставка и оплата</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>FAQ</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Личный кабинет</span><span class="sel-ring"></span></label>
+            </div>
+            <div class="brif-field-wrap">
+              <span class="input-bar" aria-hidden="true"></span>
+              <textarea rows="3" class="brif-textarea" placeholder="Дополнительно о структуре и логике сайта"></textarea>
+            </div>
+          </section>
+
+          <!-- 04 Функционал -->
+          <section class="brif-section" id="step4" data-step="4">
+            <div class="brif-section-head">
+              <span class="brif-section-num">04</span>
+              <h2 class="brif-section-title">Функционал</h2>
+            </div>
+            <p class="brif-section-desc">Что сайт должен уметь? Отметьте нужное.</p>
+            <div class="brif-chips">
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Форма заявки</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Онлайн-оплата</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Корзина и заказы</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Каталог товаров</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Личный кабинет</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Интеграция с 1С</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>CRM-интеграция</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Telegram-бот</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>Калькулятор</span><span class="sel-ring"></span></label>
+              <label class="brif-chip-wrap"><input type="checkbox" class="brif-toggle-input"><span class="brif-chip"><span class="brif-chip-icon"></span>SEO-настройки</span><span class="sel-ring"></span></label>
+            </div>
+            <div class="brif-field-wrap">
+              <span class="input-bar" aria-hidden="true"></span>
+              <textarea rows="3" class="brif-textarea" placeholder="Особые требования к функционалу или интеграциям"></textarea>
+            </div>
+          </section>
+
+          <!-- 05 Дизайн -->
+          <section class="brif-section" id="step5" data-step="5">
+            <div class="brif-section-head">
+              <span class="brif-section-num">05</span>
+              <h2 class="brif-section-title">Дизайн и референсы</h2>
+            </div>
+            <p class="brif-section-desc">Какой визуальный стиль вам ближе? Можно выбрать несколько.</p>
+            <div class="brif-design-grid">
+
+              <label class="brif-design-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <span class="brif-design-card">
+                  <span class="brif-design-preview" style="background:linear-gradient(150deg,#0d0d0d,#1c1c1c)"><span style="width:46%;height:2px;background:#3a3a3a"></span></span>
+                  <span class="brif-design-label">Минимализм</span>
+                </span>
+                <span class="sel-ring"></span><span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-design-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <span class="brif-design-card">
+                  <span class="brif-design-preview" style="background:linear-gradient(180deg,#000,#161616);position:relative"><span style="position:absolute;bottom:14px;left:14px;width:60%;height:8px;border-radius:3px;background:var(--accent)"></span></span>
+                  <span class="brif-design-label">Тёмная тема</span>
+                </span>
+                <span class="sel-ring"></span><span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-design-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <span class="brif-design-card">
+                  <span class="brif-design-preview" style="background:#101010;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto 1fr;gap:5px;padding:13px;align-content:start">
+                    <span style="grid-column:1/4;height:7px;border-radius:2px;background:#2e2e2e"></span>
+                    <span style="height:28px;border-radius:3px;background:#242424"></span>
+                    <span style="height:28px;border-radius:3px;background:#242424"></span>
+                    <span style="height:28px;border-radius:3px;background:#242424"></span>
+                  </span>
+                  <span class="brif-design-label">Корпоративный</span>
+                </span>
+                <span class="sel-ring"></span><span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-design-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <span class="brif-design-card">
+                  <span class="brif-design-preview" style="background:linear-gradient(135deg,#6f3aa6,#c179ff)"><span style="width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,0.85)"></span></span>
+                  <span class="brif-design-label">Яркий / Поп</span>
+                </span>
+                <span class="sel-ring"></span><span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-design-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <span class="brif-design-card">
+                  <span class="brif-design-preview" style="background:#0e0e0e;font-weight:800;font-size:38px;color:#d8d8d8">Aa</span>
+                  <span class="brif-design-label">Типографика</span>
+                </span>
+                <span class="sel-ring"></span><span class="sel-check">✓</span>
+              </label>
+
+              <label class="brif-design-wrap">
+                <input type="checkbox" class="brif-toggle-input">
+                <span class="brif-design-card">
+                  <span class="brif-design-preview" style="background:#e8e8e8;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;padding:13px">
+                    <span style="background:#000;border-radius:2px"></span>
+                    <span style="background:#e8e8e8;border:2px solid #000;border-radius:2px"></span>
+                    <span style="background:#e8e8e8;border:2px solid #000;border-radius:2px"></span>
+                    <span style="background:#000;border-radius:2px"></span>
+                  </span>
+                  <span class="brif-design-label">Брутализм</span>
+                </span>
+                <span class="sel-ring"></span><span class="sel-check">✓</span>
+              </label>
+
+            </div>
+            <div class="brif-field-wrap">
+              <span class="input-bar" aria-hidden="true"></span>
+              <textarea rows="3" class="brif-textarea" placeholder="Сайты-референсы (ссылки) — что в них нравится и что нет"></textarea>
+            </div>
+            <label class="brif-upload">
+              <span class="brif-upload-icon">↑</span>
+              <span class="brif-upload-title">Логотип, брендбук, фирменные материалы</span>
+              <span class="brif-upload-hint">PNG · SVG · AI · PDF — перетащите или нажмите</span>
+              <input type="file" multiple style="display:none">
+            </label>
+          </section>
+
+          <!-- 06 Контент -->
+          <section class="brif-section" id="step6" data-step="6">
+            <div class="brif-section-head">
+              <span class="brif-section-num">06</span>
+              <h2 class="brif-section-title">Контент</h2>
+            </div>
+            <p class="brif-section-desc">Тексты и фотографии для сайта — есть или нужно создать?</p>
+            <div class="brif-radios">
+
+              <label class="brif-radio-wrap">
+                <input type="radio" name="content" class="brif-toggle-input">
+                <span class="brif-radio">
+                  <span class="brif-radio-circle"><span class="brif-radio-dot"></span></span>
+                  <span class="brif-radio-body">
+                    <span class="brif-radio-title">Готовлю сам</span>
+                    <span class="brif-radio-desc">Есть тексты и фотографии — загружу или пришлю.</span>
+                  </span>
+                </span>
+                <span class="sel-ring"></span>
+              </label>
+
+              <label class="brif-radio-wrap">
+                <input type="radio" name="content" class="brif-toggle-input">
+                <span class="brif-radio">
+                  <span class="brif-radio-circle"><span class="brif-radio-dot"></span></span>
+                  <span class="brif-radio-body">
+                    <span class="brif-radio-title">Нужна помощь</span>
+                    <span class="brif-radio-desc">Подготовьте часть материалов, остальное предоставлю.</span>
+                  </span>
+                </span>
+                <span class="sel-ring"></span>
+              </label>
+
+              <label class="brif-radio-wrap">
+                <input type="radio" name="content" class="brif-toggle-input">
+                <span class="brif-radio">
+                  <span class="brif-radio-circle"><span class="brif-radio-dot"></span></span>
+                  <span class="brif-radio-body">
+                    <span class="brif-radio-title">Всё на вас</span>
+                    <span class="brif-radio-desc">Напишите тексты и подберите изображения — работаем под ключ.</span>
+                  </span>
+                </span>
+                <span class="sel-ring"></span>
+              </label>
+
+            </div>
+            <label class="brif-upload">
+              <span class="brif-upload-icon">↑</span>
+              <span class="brif-upload-title">Загрузите ТЗ или имеющиеся материалы</span>
+              <span class="brif-upload-hint">DOC · PDF · XLS · ZIP — до 25 МБ</span>
+              <input type="file" multiple style="display:none">
+            </label>
+          </section>
+
+          <!-- 07 Контакты -->
+          <section class="brif-section" id="step7" data-step="7">
+            <div class="brif-section-head">
+              <span class="brif-section-num">07</span>
+              <h2 class="brif-section-title">Контакты</h2>
+            </div>
+            <p class="brif-section-desc">Куда прислать оценку и предложение по проекту.</p>
+            <div style="display:flex;flex-direction:column;gap:14px">
+              <div class="input-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <input id="brifName" type="text" class="field" placeholder="Ваше имя" autocomplete="name">
+              </div>
+              <div class="brif-2col">
+                <div class="input-wrap">
+                  <span class="input-bar" aria-hidden="true"></span>
+                  <input id="brifPhone" type="tel" class="field" placeholder="Телефон" autocomplete="tel">
+                </div>
+                <div class="input-wrap">
+                  <span class="input-bar" aria-hidden="true"></span>
+                  <input id="brifEmail" type="email" class="field" placeholder="Email" autocomplete="email">
+                </div>
+              </div>
+              <div class="brif-field-wrap">
+                <span class="input-bar" aria-hidden="true"></span>
+                <textarea rows="3" class="brif-textarea" placeholder="Комментарий, бюджет, желаемые сроки (необязательно)"></textarea>
+              </div>
+            </div>
+          </section>
+
+          <!-- Submit -->
+          <div class="brif-submit">
+            <button type="button" class="brif-submit-btn" onclick="submitBrif()">Отправить бриф</button>
+            <p class="brif-privacy">* Нажимая на кнопку вы соглашаетесь с условиями Политики конфиденциальности</p>
+          </div>
+
+        </div>
+      </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-inner">
+          <a href="nevobit.html" class="footer-logo">
+            <span class="footer-bars" aria-hidden="true">
+              <span class="footer-bar"></span>
+              <span class="footer-bar"></span>
+            </span>
+            nevobit
+          </a>
+          <span class="footer-copy">© 2026 nevobit · Разработка сайтов на Битрикс, WordPress и Vue</span>
+          <a href="tel:89140073313" class="footer-phone">8 914 007 3313</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <button class="brif-scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Вверх">↑</button>
+
+  <script src="main.js"></script>
+  <script src="brif.js"></script>
+</body>
+</html>
